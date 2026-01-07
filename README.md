@@ -68,7 +68,7 @@ CACHE_DURATION_HOURS=24
 - VirusTotal: https://www.virustotal.com/gui/join-us
 - URLScan.io: https://urlscan.io/user/signup
 - OpenAI: https://platform.openai.com/api-keys
-- WHOIS: https://whoisxml.com/
+- WHOIS: https://billing.whoisfreaks.com/login
 
 ### 2. Run with Docker
 

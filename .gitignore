@@ -1,0 +1,73 @@
+# Python venv
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Database files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+ipwd.db
+
+# Environment files
+backend/.env
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# Go specific
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+main
+backend/main
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Docker
+.dockerignore
+
+# Node (Frontend already has its own .gitignore)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
